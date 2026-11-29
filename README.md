@@ -2,6 +2,10 @@
 
 フルスタックエンジニア（Java / Go / TypeScript）
 
+> 業務委託・転職のご相談を受け付けています。Java / Go / TypeScript を中心に、設計から実装・テストまで対応します。
+>
+> [メール](mailto:teni213638395636@gmail.com) ・ [LinkedIn](https://www.linkedin.com/in/tonbiattack/) ・ [公開物の一覧](https://tonbiattack.github.io/)
+
 ## About
 
 フロントエンドからバックエンド、データベース・キャッシュまで、プロダクト全体を見据えた設計・実装・テストに取り組んでいます。
@@ -29,9 +33,21 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 - [Local Memo Diff](https://tonbiattack.github.io/local-memo-diff/) — localStorageだけで動くメモと差分比較のワークスペース
 - [Instant Mic](https://github.com/tonbiattack/instant-mic/releases) — Androidスマホを同じLANのWindows PCの音声入力キーボードにするアプリ
 - [Pictobi（ピクトビ）](https://github.com/tonbiattack/fastest-picture-viewer/releases) — フォルダ単位で画像を閲覧できるAndroid画像ビューア
+- [Device Warden](https://apps.microsoft.com/detail/9P1HSTHZX5KH) — Android端末を人間とAIエージェントで取り合わないようにするリース管理ツール（Microsoft Store）
+- [ZipSweep](https://apps.microsoft.com/detail/9P1CF06QFZG6) — 解凍済みフォルダを内容一致（SHA-256）まで検証して整理するWindowsアプリ（Microsoft Store）
+- [ZipScope](https://apps.microsoft.com/detail/9PKL9QQXB65R) — ZIP・CBZを解凍せずに閲覧するWindowsアプリ（Microsoft Store）
 - [Arrow Button Mapper](https://chromewebstore.google.com/detail/ejnlggdofblmjagoeijifpjggmgjcibj) — 登録したリンクやボタンを左右矢印キーで操作するChrome拡張
+- [GitHub Repo Sorter](https://chromewebstore.google.com/detail/kdfckoloaojcpjpabbcjlbiekiafdmom) — GitHubのリポジトリ一覧を最近の活動順に並べ替えるChrome拡張
 
 **[公開物の一覧を見る](https://tonbiattack.github.io/)** — アプリの画面やAPK、その他の拡張機能も掲載しています。
+
+## OSS
+
+- [dsh-workspace-project-labels](https://github.com/tonbiattack/dsh-workspace-project-labels) — DeepSeek HarnessのWeb GUIに、セッションごとのプロジェクト名を色付きチップで表示するプラグイン（MIT）
+- [Balatro AI](https://github.com/tonbiattack/balatro-ai) — LLMと数値ツールだけでBalatroのBlack Deck / Gold Stakeを突破したbot。判断の全トレースを公開
+- [link-watcher](https://github.com/tonbiattack/link-watcher) — Webページの新着リンクだけをLINEに通知するPythonツール（GitHub Actions対応）
+- [Web State Inspector](https://github.com/tonbiattack/web-state-inspector) — 操作・通信・例外をTimelineにまとめ、AIに渡せる形で書き出すChrome DevTools拡張
+- [multi-drive-copy](https://github.com/tonbiattack/multi-drive-copy) — 複数ドライブへSHA-256検証つきでコピーするWindowsツール（PowerShell / WinForms）
 
 ## by Tests シリーズ
 
