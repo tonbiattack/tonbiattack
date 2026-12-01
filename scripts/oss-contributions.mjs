@@ -254,7 +254,7 @@ function render(theme) {
 
   const footerY = H - 10;
   out.push(
-    `<text x="${PAD}" y="${footerY}" font-family="${FONT}" font-size="10" fill="${c.muted}">${hidden > 0 ? `直近${MAX_ROWS}件を表示（ほか${hidden}件）· ` : ""}generated from GitHub API · updated ${new Date().toISOString().slice(0, 10)}</text>`,
+    `<text x="${PAD}" y="${footerY}" font-family="${FONT}" font-size="10" fill="${c.muted}">${hidden > 0 ? `直近${MAX_ROWS}件を表示（ほか${hidden}件）· ` : ""}generated from GitHub API</text>`,
   );
   out.push("</svg>");
   return out.join("\n");
