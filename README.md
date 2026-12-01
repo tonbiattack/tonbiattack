@@ -14,7 +14,7 @@ Java・Go・TypeScriptを主軸に、Nuxt 3 / NestJSによるWebアプリケー�
 
 特に、再現可能なバグ修正とデバッグが好きです。失敗を観測し、原因を切り分け、最小限の修正と回帰テストにつなげるプロセスを大切にしています。
 
-最近はバイブコーディングにはまっていて、AIエージェントと対話しながら設計から実装・テストまで一気に進める開発スタイルを日々試しています。
+最近はバイブコーディングにはまっていて、AIエージェントと対話しながら設計から実装・テストまで一気に進める開発スタイルを日々試しています。DeepSeek Harnessのプラグインを中心に、他者のOSSへも不具合修正や日本語UIの改善を送っています。
 
 I'm a full-stack engineer sharing practical insights on design, implementation, and testing.
 
@@ -31,6 +31,7 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 - [Type Rush](https://tonbiattack.github.io/type-rush/) — ひらがなの短文を5問入力し、クリアまでの時間を計測するタイピングゲーム
 - [UI Rush](https://tonbiattack.github.io/ui-rush/) — 操作できるデモを見て、UIコンポーネントの名称を4択で答えるクイズ
 - [Local Memo Diff](https://tonbiattack.github.io/local-memo-diff/) — localStorageだけで動くメモと差分比較のワークスペース
+- [SQL探偵：ログの死角](https://tonbiattack.github.io/sql-detective/) — ランダム生成されたログDBから証拠をたどり、犯人を1人告発する推理ゲーム（ブラウザ版／SQL CLI版）
 - [Instant Mic](https://github.com/tonbiattack/instant-mic/releases) — Androidスマホを同じLANのWindows PCの音声入力キーボードにするアプリ
 - [Pictobi（ピクトビ）](https://github.com/tonbiattack/fastest-picture-viewer/releases) — フォルダ単位で画像を閲覧できるAndroid画像ビューア
 - [Device Warden](https://apps.microsoft.com/detail/9P1HSTHZX5KH) — Android端末を人間とAIエージェントで取り合わないようにするリース管理ツール（Microsoft Store）
@@ -44,10 +45,22 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 ## OSS
 
 - [dsh-workspace-project-labels](https://github.com/tonbiattack/dsh-workspace-project-labels) — DeepSeek HarnessのWeb GUIに、セッションごとのプロジェクト名を色付きチップで表示するプラグイン（MIT）
+- [github-fork-autopilot](https://github.com/tonbiattack/github-fork-autopilot) — フォークを検知し、リポジトリを読み取り専用で分析して日本語のIssueを作る常駐ツール（Go / MIT）
 - [Balatro AI](https://github.com/tonbiattack/balatro-ai) — LLMと数値ツールだけでBalatroのBlack Deck / Gold Stakeを突破したbot。判断の全トレースを公開
 - [link-watcher](https://github.com/tonbiattack/link-watcher) — Webページの新着リンクだけをLINEに通知するPythonツール（GitHub Actions対応）
 - [Web State Inspector](https://github.com/tonbiattack/web-state-inspector) — 操作・通信・例外をTimelineにまとめ、AIに渡せる形で書き出すChrome DevTools拡張
 - [multi-drive-copy](https://github.com/tonbiattack/multi-drive-copy) — 複数ドライブへSHA-256検証つきでコピーするWindowsツール（PowerShell / WinForms）
+- [recursive-unzip](https://github.com/tonbiattack/recursive-unzip) — ネストしたZIPを再帰的に展開するGo製CLI
+
+## OSSへのコントリビュート
+
+他者のリポジトリにマージされた変更です。直近はDeepSeek Harnessまわりのプラグインが中心です。
+
+- [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — 自走ループがモデルの完了報告を無視して続く問題を修正（20ファイル、+468/−16）
+- [dsh-mobile #477](https://github.com/saya-ch/dsh-mobile/pull/477) — プラグイン・Androidアプリ・Windowsクライアントの日本語UI文言を整理（+30/−30）
+- [muse-auto-approve #7](https://github.com/homieyangg/muse-auto-approve/pull/7) — 承認カードの自動許可拡張に、日本語UIと承認カードへの対応を追加（19ファイル、+950/−31）
+
+レビュー待ち: [garmin-mcp](https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack)・[dsh-model-palette #14](https://github.com/Jensen-Yao/dsh-model-palette/pull/14)
 
 ## by Tests シリーズ
 
