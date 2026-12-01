@@ -1,0 +1,44 @@
+name: OSS contributions graph
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - scripts/oss-contributions.mjs
+      - .github/workflows/oss-contributions.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: oss-contributions
+  cancel-in-progress: true
+
+jobs:
+  render:
+    name: Render contribution graph
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Generate SVGs
+        run: node scripts/oss-contributions.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/oss-contributions-light.svg assets/oss-contributions-dark.svg
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore: update OSS contributions graph"
+            git push
+          fi

@@ -56,11 +56,18 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 
 他者のリポジトリにマージされた変更です。直近はDeepSeek Harnessまわりのプラグインが中心です。
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-dark.svg">
+  <img alt="OSSへのコントリビュート（マージ済みPRの行数）" src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-light.svg">
+</picture>
+
 - [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — 自走ループがモデルの完了報告を無視して続く問題を修正（20ファイル、+468/−16）
 - [dsh-mobile #477](https://github.com/saya-ch/dsh-mobile/pull/477) — プラグイン・Androidアプリ・Windowsクライアントの日本語UI文言を整理（+30/−30）
 - [muse-auto-approve #7](https://github.com/homieyangg/muse-auto-approve/pull/7) — 承認カードの自動許可拡張に、日本語UIと承認カードへの対応を追加（19ファイル、+950/−31）
 
 レビュー待ち: [garmin-mcp](https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack)・[dsh-model-palette #14](https://github.com/Jensen-Yao/dsh-model-palette/pull/14)
+
+グラフは GitHub Actions が GitHub API から毎日生成しています（[スクリプト](scripts/oss-contributions.mjs)）。
 
 ## by Tests シリーズ
 
