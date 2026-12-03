@@ -32,8 +32,10 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 - [UI Rush](https://tonbiattack.github.io/ui-rush/) — 操作できるデモを見て、UIコンポーネントの名称を4択で答えるクイズ
 - [Local Memo Diff](https://tonbiattack.github.io/local-memo-diff/) — localStorageだけで動くメモと差分比較のワークスペース
 - [SQL探偵：ログの死角](https://tonbiattack.github.io/sql-detective/) — ランダム生成されたログDBから証拠をたどり、犯人を1人告発する推理ゲーム（ブラウザ版／SQL CLI版）
+- [Brutal Filter](https://tonbiattack.github.io/brutal-filter/) — 希望条件に当てはまる人が日本に何人いるかを公的統計から推計するWebアプリ
 - [Instant Mic](https://github.com/tonbiattack/instant-mic/releases) — Androidスマホを同じLANのWindows PCの音声入力キーボードにするアプリ
 - [Pictobi（ピクトビ）](https://github.com/tonbiattack/fastest-picture-viewer/releases) — フォルダ単位で画像を閲覧できるAndroid画像ビューア
+- [Muse Auto Approve for Android](https://github.com/tonbiattack/muse-auto-approve-android/releases) — Muse（muse.ai）の承認カードを、許可した低リスク操作だけ自動承認する非公式Androidクライアント（署名済みAPK）
 - [Device Warden](https://apps.microsoft.com/detail/9P1HSTHZX5KH) — Android端末を人間とAIエージェントで取り合わないようにするリース管理ツール（Microsoft Store）
 - [ZipSweep](https://apps.microsoft.com/detail/9P1CF06QFZG6) — 解凍済みフォルダを内容一致（SHA-256）まで検証して整理するWindowsアプリ（Microsoft Store）
 - [ZipScope](https://apps.microsoft.com/detail/9PKL9QQXB65R) — ZIP・CBZを解凍せずに閲覧するWindowsアプリ（Microsoft Store）
@@ -51,6 +53,8 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 - [Web State Inspector](https://github.com/tonbiattack/web-state-inspector) — 操作・通信・例外をTimelineにまとめ、AIに渡せる形で書き出すChrome DevTools拡張
 - [multi-drive-copy](https://github.com/tonbiattack/multi-drive-copy) — 複数ドライブへSHA-256検証つきでコピーするWindowsツール（PowerShell / WinForms）
 - [recursive-unzip](https://github.com/tonbiattack/recursive-unzip) — ネストしたZIPを再帰的に展開するGo製CLI
+- [site-scout](https://github.com/tonbiattack/site-scout) — 地域・業種・キーワードからWebサイト候補を集めて診断し、改善余地を一覧にするローカルツール（Go / APIキー不要 / MIT）
+- [github-fork-issue](https://github.com/tonbiattack/github-fork-issue) — GitHubのリポジトリを全ブランチごとフォークし、Issuesを有効化して保存先へ1クリックでcloneするChrome拡張（MIT / ストア公開準備中）
 
 ## OSSへのコントリビュート
 
