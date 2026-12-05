@@ -33,6 +33,9 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 - [Local Memo Diff](https://tonbiattack.github.io/local-memo-diff/) — localStorageだけで動くメモと差分比較のワークスペース
 - [SQL探偵：ログの死角](https://tonbiattack.github.io/sql-detective/) — ランダム生成されたログDBから証拠をたどり、犯人を1人告発する推理ゲーム（ブラウザ版／SQL CLI版）
 - [Brutal Filter](https://tonbiattack.github.io/brutal-filter/) — 希望条件に当てはまる人が日本に何人いるかを公的統計から推計するWebアプリ
+- [応用アルゴリズム図鑑](https://tonbiattack.github.io/algo-patterns/) — 解法パターンを一手ずつ図で追える、実行トレース同期のアルゴリズム学習サイト
+- [Security Visualizer](https://tonbiattack.github.io/security-visualizer/) — 対策前と対策後を切り替えて確かめる、Webセキュリティの図解教材（21本）
+- [Pace Vision](https://tonbiattack.github.io/pace-vision/) — 目標ペースで走る景色を一人称視点で追体験し、GPXと比較できるランニング用シミュレータ
 - [Instant Mic](https://github.com/tonbiattack/instant-mic/releases) — Androidスマホを同じLANのWindows PCの音声入力キーボードにするアプリ
 - [Pictobi（ピクトビ）](https://github.com/tonbiattack/fastest-picture-viewer/releases) — フォルダ単位で画像を閲覧できるAndroid画像ビューア
 - [Muse Auto Approve for Android](https://github.com/tonbiattack/muse-auto-approve-android/releases) — Muse（muse.ai）の承認カードを、許可した低リスク操作だけ自動承認する非公式Androidクライアント（署名済みAPK）
