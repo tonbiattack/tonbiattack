@@ -145,8 +145,8 @@ AWS 資格
 [![Qiita Articles](https://badgen.org/img/qiita/tonbi_attack/articles?style=plastic)](https://qiita.com/tonbi_attack)
 
 <!-- QIITA-POST-LIST:START -->
+- [DSHで実際に使っているプラグイン10個を用途ごとに整理する](https://qiita.com/tonbi_attack/items/a74441fd01ded0246679)
+- [DSHのセッション一覧にプロジェクト名と色を取り戻すプラグインを作った](https://qiita.com/tonbi_attack/items/71ae4082df0483635db1)
 - [AIへの「良い指示」は変わり続ける：実装詳細より文脈と制約を渡す](https://qiita.com/tonbi_attack/items/08204cc08e2b5b48b09e)
 - [まずAIに任せる 人間を例外処理にするAI-defaultな開発スタイル](https://qiita.com/tonbi_attack/items/4945f6066a2c7e99fdb8)
-- [Spring MyBatisでsnake_case列がcamelCaseへ入らない理由をデバッグする](https://qiita.com/tonbi_attack/items/ec984b0b175050342423)
-- [QuixBugsのJavaでhareがnullになる連結リストの循環検出バグをデバッグする](https://qiita.com/tonbi_attack/items/bdcfd270ef7f378da529)
 <!-- QIITA-POST-LIST:END -->
