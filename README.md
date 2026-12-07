@@ -131,11 +131,11 @@ AWS 資格
 [![Zenn Articles](https://badgen.org/img/zenn/tonbi_attack/articles?style=plastic)](https://zenn.dev/tonbi_attack)
 
 <!-- ZENN-POST-LIST:START -->
+- [DSHで実際に使っているプラグイン10個を用途ごとに整理する](https://zenn.dev/tonbi_attack/articles/dsh-recommended-plugins)
 - [DSHのセッション一覧にプロジェクト名と色を取り戻すプラグインを作った](https://zenn.dev/tonbi_attack/articles/dsh-session-list-project-labels)
 - [Spring MyBatisでsnake_case列がcamelCaseへ入らない理由をデバッグする](https://zenn.dev/tonbi_attack/articles/spring-mybatis-snake-case-camel-case-mapping)
 - [SOAP XMLの名前空間はなぜ分かりにくいのか：prefix・default namespace・QNameを最小例で理解する](https://zenn.dev/tonbi_attack/articles/soap-xml-namespace-prefix-default-namespace-qname)
 - [SIer・自社開発・SESを全部経験して分かった、会社形態より重要だった5つの判断軸](https://zenn.dev/tonbi_attack/articles/sier-inhouse-ses-workstyle)
-- [QuixBugsのJavaでフラット化がStackOverflowErrorになるバグをデバッグする：スカラーのbase caseを直す](https://zenn.dev/tonbi_attack/articles/quixbugs-java-flatten-stackoverflowerror)
 <!-- ZENN-POST-LIST:END -->
 
 ### 🕐 最新記事（Qiita）
