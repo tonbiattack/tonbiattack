@@ -145,8 +145,8 @@ AWS 資格
 [![Qiita Articles](https://badgen.org/img/qiita/tonbi_attack/articles?style=plastic)](https://qiita.com/tonbi_attack)
 
 <!-- QIITA-POST-LIST:START -->
+- [AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ](https://qiita.com/tonbi_attack/items/12e8f9e4de79a19d0d5e)
 - [DSHのサブエージェントで外部モデルを使う：Logfareを例にした設定と注意点](https://qiita.com/tonbi_attack/items/3526f58cbaed438160fd)
 - [Tailscale の FunnelOnly で外からは繋がるのに内からは繋がらない問題を調査した](https://qiita.com/tonbi_attack/items/a6b9a530af884601f7d9)
 - [DSHで実際に使っているプラグイン10個を用途ごとに整理する](https://qiita.com/tonbi_attack/items/a74441fd01ded0246679)
-- [DSHのセッション一覧にプロジェクト名と色を取り戻すプラグインを作った](https://qiita.com/tonbi_attack/items/71ae4082df0483635db1)
 <!-- QIITA-POST-LIST:END -->
