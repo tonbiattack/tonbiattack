@@ -131,11 +131,11 @@ AWS 資格
 [![Zenn Articles](https://badgen.org/img/zenn/tonbi_attack/articles?style=plastic)](https://zenn.dev/tonbi_attack)
 
 <!-- ZENN-POST-LIST:START -->
+- [AI貧民のAIコーディング：10ドル台のサブスクを回して日数を稼ぐ](https://zenn.dev/tonbi_attack/articles/ai-budget-coding)
 - [DSHのサブエージェントで外部モデルを使う：Logfareを例にした設定と注意点](https://zenn.dev/tonbi_attack/articles/dsh-subagent-external-model-logfare)
 - [Tailscale の FunnelOnly で外からは繋がるのに内からは繋がらない問題を調査した](https://zenn.dev/tonbi_attack/articles/tailscale-funnel-magicdns)
 - [DSHで実際に使っているプラグイン10個を用途ごとに整理する](https://zenn.dev/tonbi_attack/articles/dsh-recommended-plugins)
 - [DSHのセッション一覧にプロジェクト名と色を取り戻すプラグインを作った](https://zenn.dev/tonbi_attack/articles/dsh-session-list-project-labels)
-- [Spring MyBatisでsnake_case列がcamelCaseへ入らない理由をデバッグする](https://zenn.dev/tonbi_attack/articles/spring-mybatis-snake-case-camel-case-mapping)
 <!-- ZENN-POST-LIST:END -->
 
 ### 🕐 最新記事（Qiita）
