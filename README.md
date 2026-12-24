@@ -68,11 +68,13 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
   <img alt="OSSへのコントリビュート（マージ済みPRの行数）" src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-light.svg">
 </picture>
 
+- [TokenTracker #1307](https://github.com/xiufengsun/TokenTracker/pull/1307) — Limits画面にOpenKodoの5時間・7日・月次クレジット枠を追加。APIキー解決順・ドル建て表示・macOSアプリ表示まで対応（31ファイル、+1,444/−38）
+- [TokenTracker #1308](https://github.com/xiufengsun/TokenTracker/pull/1308) — Limits画面にCommand Codeの月次クレジット枠を追加（8ファイル、+231/−13）
 - [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — 自走ループがモデルの完了報告を無視して続く問題を修正（20ファイル、+468/−16）
 - [dsh-mobile #477](https://github.com/saya-ch/dsh-mobile/pull/477) — プラグイン・Androidアプリ・Windowsクライアントの日本語UI文言を整理（+30/−30）
 - [muse-auto-approve #7](https://github.com/homieyangg/muse-auto-approve/pull/7) — 承認カードの自動許可拡張に、日本語UIと承認カードへの対応を追加（19ファイル、+950/−31）
 
-レビュー待ち: [garmin-mcp](https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack)・[dsh-model-palette #14](https://github.com/Jensen-Yao/dsh-model-palette/pull/14)
+レビュー待ち: [dsh-office-plugin #3](https://github.com/geguanming/dsh-office-plugin/pull/3)・[garmin-mcp](https://github.com/barcia/garmin-mcp/pulls?q=is%3Apr+author%3Atonbiattack)・[dsh-model-palette #14](https://github.com/Jensen-Yao/dsh-model-palette/pull/14)・[shellgei160 #82](https://github.com/shellgei/shellgei160/pull/82)
 
 グラフは GitHub Actions が GitHub API から毎日生成しています（[スクリプト](scripts/oss-contributions.mjs)）。
 
