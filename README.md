@@ -1,5 +1,7 @@
 # Hi 👋, I'm Daichi Toyooka
 
+[English](README.en.md) | 日本語
+
 フルスタックエンジニア（Java / Go / TypeScript）
 
 > 業務委託・転職のご相談を受け付けています。Java / Go / TypeScript を中心に、設計から実装・テストまで対応します。

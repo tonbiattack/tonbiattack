@@ -141,8 +141,40 @@ function measure(s) {
 
 const FONT = "Segoe UI, Helvetica, Arial, sans-serif";
 
-function render(theme) {
+const TEXT = {
+  ja: {
+    subtitle: "他者のリポジトリへマージされたプルリクエスト",
+    added: "追加行",
+    deleted: "削除行",
+    merged: (n) => `マージ ${n}`,
+    repos: (n) => `リポジトリ ${n}`,
+    lines: (a, d) => `+${fmt(a)} / −${fmt(d)} 行`,
+    open: (n) => `レビュー待ち ${n}`,
+    dateCaption: "マージ日 / リポジトリ",
+    diffCaption: "追加 / 削除",
+    empty: "まだマージされたプルリクエストはありません",
+    footer: (hidden) =>
+      `${hidden > 0 ? `直近${MAX_ROWS}件を表示（ほか${hidden}件）· ` : ""}generated from GitHub API`,
+  },
+  en: {
+    subtitle: "Pull requests merged into other people's repositories",
+    added: "Lines added",
+    deleted: "Lines deleted",
+    merged: (n) => `Merged ${n}`,
+    repos: (n) => `${n} repos`,
+    lines: (a, d) => `+${fmt(a)} / −${fmt(d)} lines`,
+    open: (n) => `Open for review ${n}`,
+    dateCaption: "Merged date / Repository",
+    diffCaption: "Added / Deleted",
+    empty: "No merged pull requests yet",
+    footer: (hidden) =>
+      `${hidden > 0 ? `Showing latest ${MAX_ROWS} (${hidden} more) · ` : ""}generated from GitHub API`,
+  },
+};
+
+function render(theme, lang) {
   const c = themes[theme];
+  const t = TEXT[lang];
   const out = [];
   out.push(
     `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="OSS contributions: ${summary.mergedCount} merged pull requests across ${summary.repoCount} repositories, +${summary.additions} -${summary.deletions} lines">`,
@@ -153,7 +185,7 @@ function render(theme) {
     `<text x="${PAD}" y="34" font-family="${FONT}" font-size="16" font-weight="600" fill="${c.fg}">OSS contributions</text>`,
   );
   out.push(
-    `<text x="${PAD}" y="54" font-family="${FONT}" font-size="12" fill="${c.muted}">他者のリポジトリへマージされたプルリクエスト</text>`,
+    `<text x="${PAD}" y="54" font-family="${FONT}" font-size="12" fill="${c.muted}">${esc(t.subtitle)}</text>`,
   );
 
   // Legend
@@ -161,21 +193,22 @@ function render(theme) {
     `<rect x="${PAD}" y="64" width="10" height="10" rx="2" fill="${c.add}"/>`,
   );
   out.push(
-    `<text x="${PAD + 16}" y="73" font-family="${FONT}" font-size="11" fill="${c.muted}">追加行</text>`,
+    `<text x="${PAD + 16}" y="73" font-family="${FONT}" font-size="11" fill="${c.muted}">${esc(t.added)}</text>`,
+  );
+  const delX = PAD + 16 + measure(t.added) + 18;
+  out.push(
+    `<rect x="${delX}" y="64" width="10" height="10" rx="2" fill="${c.del}"/>`,
   );
   out.push(
-    `<rect x="${PAD + 68}" y="64" width="10" height="10" rx="2" fill="${c.del}"/>`,
-  );
-  out.push(
-    `<text x="${PAD + 84}" y="73" font-family="${FONT}" font-size="11" fill="${c.muted}">削除行</text>`,
+    `<text x="${delX + 16}" y="73" font-family="${FONT}" font-size="11" fill="${c.muted}">${esc(t.deleted)}</text>`,
   );
 
   // Stat chips, right aligned
   const stats = [
-    `マージ ${summary.mergedCount}`,
-    `リポジトリ ${summary.repoCount}`,
-    `+${fmt(summary.additions)} / −${fmt(summary.deletions)} 行`,
-    `レビュー待ち ${summary.openCount}`,
+    t.merged(summary.mergedCount),
+    t.repos(summary.repoCount),
+    t.lines(summary.additions, summary.deletions),
+    t.open(summary.openCount),
   ];
   let chipX = W - PAD;
   for (const label of stats.reverse()) {
@@ -188,15 +221,15 @@ function render(theme) {
   // Column captions
   const captionY = HEADER_H - 12;
   out.push(
-    `<text x="${PAD}" y="${captionY}" font-family="${FONT}" font-size="10" fill="${c.muted}">マージ日 / リポジトリ</text>`,
+    `<text x="${PAD}" y="${captionY}" font-family="${FONT}" font-size="10" fill="${c.muted}">${esc(t.dateCaption)}</text>`,
   );
   out.push(
-    `<text x="${W - PAD}" y="${captionY}" text-anchor="end" font-family="${FONT}" font-size="10" fill="${c.muted}">追加 / 削除</text>`,
+    `<text x="${W - PAD}" y="${captionY}" text-anchor="end" font-family="${FONT}" font-size="10" fill="${c.muted}">${esc(t.diffCaption)}</text>`,
   );
 
   if (shown.length === 0) {
     out.push(
-      `<text x="${W / 2}" y="${HEADER_H + ROW_H}" text-anchor="middle" font-family="${FONT}" font-size="13" fill="${c.muted}">まだマージされたプルリクエストはありません</text>`,
+      `<text x="${W / 2}" y="${HEADER_H + ROW_H}" text-anchor="middle" font-family="${FONT}" font-size="13" fill="${c.muted}">${esc(t.empty)}</text>`,
     );
   }
 
@@ -254,15 +287,24 @@ function render(theme) {
 
   const footerY = H - 10;
   out.push(
-    `<text x="${PAD}" y="${footerY}" font-family="${FONT}" font-size="10" fill="${c.muted}">${hidden > 0 ? `直近${MAX_ROWS}件を表示（ほか${hidden}件）· ` : ""}generated from GitHub API</text>`,
+    `<text x="${PAD}" y="${footerY}" font-family="${FONT}" font-size="10" fill="${c.muted}">${esc(t.footer(hidden))}</text>`,
   );
   out.push("</svg>");
   return out.join("\n");
 }
 
 await mkdir("assets", { recursive: true });
-await writeFile("assets/oss-contributions-light.svg", render("light"));
-await writeFile("assets/oss-contributions-dark.svg", render("dark"));
+for (const [lang, suffix] of [
+  ["ja", ""],
+  ["en", "-en"],
+]) {
+  for (const theme of ["light", "dark"]) {
+    await writeFile(
+      `assets/oss-contributions${suffix}-${theme}.svg`,
+      render(theme, lang),
+    );
+  }
+}
 console.log(
-  `wrote assets/oss-contributions-{light,dark}.svg (merged ${summary.mergedCount}, repos ${summary.repoCount}, +${summary.additions}/-${summary.deletions}, open ${summary.openCount})`,
+  `wrote assets/oss-contributions{,-en}-{light,dark}.svg (merged ${summary.mergedCount}, repos ${summary.repoCount}, +${summary.additions}/-${summary.deletions}, open ${summary.openCount})`,
 );
