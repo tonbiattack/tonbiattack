@@ -170,6 +170,20 @@ const TEXT = {
     footer: (hidden) =>
       `${hidden > 0 ? `Showing latest ${MAX_ROWS} (${hidden} more) · ` : ""}generated from GitHub API`,
   },
+  zh: {
+    subtitle: "合并到他人仓库的 Pull Request",
+    added: "新增行",
+    deleted: "删除行",
+    merged: (n) => `已合并 ${n}`,
+    repos: (n) => `仓库 ${n}`,
+    lines: (a, d) => `+${fmt(a)} / −${fmt(d)} 行`,
+    open: (n) => `待审核 ${n}`,
+    dateCaption: "合并日期 / 仓库",
+    diffCaption: "新增 / 删除",
+    empty: "还没有已合并的 Pull Request",
+    footer: (hidden) =>
+      `${hidden > 0 ? `显示最近 ${MAX_ROWS} 条（其余 ${hidden} 条）· ` : ""}generated from GitHub API`,
+  },
 };
 
 function render(theme, lang) {
@@ -297,6 +311,7 @@ await mkdir("assets", { recursive: true });
 for (const [lang, suffix] of [
   ["ja", ""],
   ["en", "-en"],
+  ["zh", "-zh"],
 ]) {
   for (const theme of ["light", "dark"]) {
     await writeFile(
@@ -306,5 +321,5 @@ for (const [lang, suffix] of [
   }
 }
 console.log(
-  `wrote assets/oss-contributions{,-en}-{light,dark}.svg (merged ${summary.mergedCount}, repos ${summary.repoCount}, +${summary.additions}/-${summary.deletions}, open ${summary.openCount})`,
+  `wrote assets/oss-contributions{,-en,-zh}-{light,dark}.svg (merged ${summary.mergedCount}, repos ${summary.repoCount}, +${summary.additions}/-${summary.deletions}, open ${summary.openCount})`,
 );

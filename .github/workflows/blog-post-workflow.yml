@@ -20,7 +20,7 @@ jobs:
         with:
           feed_list: "https://zenn.dev/tonbi_attack/feed"
           max_post_count: "5"
-          readme_path: "README.md,README.en.md"
+          readme_path: "README.md,README.en.md,README.zh-CN.md"
           gh_token: ${{ secrets.GITHUB_TOKEN }}
           comment_tag_name: "ZENN-POST-LIST"
       - name: Pull in Qiita posts
@@ -28,6 +28,6 @@ jobs:
         with:
           feed_list: "https://qiita.com/tonbi_attack/feed.atom"
           max_post_count: "5"
-          readme_path: "README.md,README.en.md"
+          readme_path: "README.md,README.en.md,README.zh-CN.md"
           gh_token: ${{ secrets.GITHUB_TOKEN }}
           comment_tag_name: "QIITA-POST-LIST"
