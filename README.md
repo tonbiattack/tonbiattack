@@ -1,6 +1,6 @@
 # Hi 👋, I'm Daichi Toyooka
 
-[English](README.en.md) | 日本語
+[English](README.en.md) | [简体中文](README.zh-CN.md) | 日本語
 
 フルスタックエンジニア（Java / Go / TypeScript）
 
