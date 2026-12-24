@@ -49,6 +49,7 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 
 ## OSS
 
+- [dsh-whisper-voice](https://github.com/tonbiattack/dsh-whisper-voice) — DeepSeek Harness標準の音声入力UIを維持しながら、Whisper large-v3-turboによるローカル音声認識を提供するプラグイン。日本語・英語が混在する技術用語に対応するプロンプトを備える（MIT / APIキー不要）
 - [dsh-workspace-project-labels](https://github.com/tonbiattack/dsh-workspace-project-labels) — DeepSeek HarnessのWeb GUIに、セッションごとのプロジェクト名を色付きチップで表示するプラグイン（MIT）
 - [github-fork-autopilot](https://github.com/tonbiattack/github-fork-autopilot) — フォークを検知し、リポジトリを読み取り専用で分析して日本語のIssueを作る常駐ツール（Go / MIT）
 - [Balatro AI](https://github.com/tonbiattack/balatro-ai) — LLMと数値ツールだけでBalatroのBlack Deck / Gold Stakeを突破したbot。判断の全トレースを公開
