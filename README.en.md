@@ -56,13 +56,14 @@ These days I'm hooked on vibe coding: designing, implementing, and testing in co
 
 ## OSS Contributions
 
-Changes merged into other people's repositories. Recently the focus has been DeepSeek Harness plugins.
+Changes merged into other people's repositories, including bug investigations reported in issues and confirmed by maintainers. Recently the focus has been DeepSeek Harness plugins.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-en-dark.svg">
   <img alt="OSS contributions (lines in merged pull requests)" src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-en-light.svg">
 </picture>
 
+- [dsh-mobile #535 (issue investigation)](https://github.com/saya-ch/dsh-mobile/issues/535) — Compared three views to investigate why ACP sessions were not shown on mobile, identifying the cause as DSH workspace grouping/collapse and ACP sessions not being attached to a workspace, not a dsh-mobile sync bug. The maintainer independently confirmed the findings and credited the report
 - [TokenTracker #1307](https://github.com/xiufengsun/TokenTracker/pull/1307) — Added 5-hour, 7-day, and monthly credit limits for OpenKodo to the Limits screen, including API-key resolution order, dollar-denominated display, and the macOS app display (31 files, +1,444/−38)
 - [TokenTracker #1308](https://github.com/xiufengsun/TokenTracker/pull/1308) — Added monthly credit limits for Command Code to the Limits screen (8 files, +231/−13)
 - [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — Fixed an issue where the auto-continue loop ignored the model's completion report and kept running (20 files, +468/−16)

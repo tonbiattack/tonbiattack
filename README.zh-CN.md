@@ -56,13 +56,14 @@
 
 ## 对 OSS 的贡献
 
-合并到他人仓库的变更。近期以 DeepSeek Harness 相关插件为主。
+合并到他人仓库的变更，包括在 Issue 中报告并得到维护者确认的缺陷原因调查。近期以 DeepSeek Harness 相关插件为主。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-zh-dark.svg">
   <img alt="对 OSS 的贡献（已合并 PR 的行数）" src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-zh-light.svg">
 </picture>
 
+- [dsh-mobile #535（Issue 调查）](https://github.com/saya-ch/dsh-mobile/issues/535) — 对比三种界面调查 ACP 会话未在移动端显示的问题，确定原因是 DSH 的工作区分组折叠与 ACP 会话未关联工作区，而非 dsh-mobile 的同步问题。维护者独立确认并将报告者列入致谢
 - [TokenTracker #1307](https://github.com/xiufengsun/TokenTracker/pull/1307) — 在 Limits 页面添加 OpenKodo 的 5 小时、7 天、月度额度。支持 API 密钥解析顺序、美元显示与 macOS 应用显示（31 个文件，+1,444/−38）
 - [TokenTracker #1308](https://github.com/xiufengsun/TokenTracker/pull/1308) — 在 Limits 页面添加 Command Code 的月度额度（8 个文件，+231/−13）
 - [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — 修复自动循环忽略模型完成报告而继续运行的问题（20 个文件，+468/−16）
