@@ -64,13 +64,14 @@ These days I'm hooked on vibe coding — building and iterating on ideas in conv
 
 ## OSSへのコントリビュート
 
-他者のリポジトリにマージされた変更です。直近はDeepSeek Harnessまわりのプラグインが中心です。
+他者のリポジトリにマージされた変更です。不具合の原因調査をIssueで報告し、メンテナーに確認されたものも含みます。直近はDeepSeek Harnessまわりのプラグインが中心です。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-dark.svg">
   <img alt="OSSへのコントリビュート（マージ済みPRの行数）" src="https://raw.githubusercontent.com/tonbiattack/tonbiattack/main/assets/oss-contributions-light.svg">
 </picture>
 
+- [dsh-mobile #535（Issue調査）](https://github.com/saya-ch/dsh-mobile/issues/535) — ACPセッションがモバイルに表示されない問題を3画面で比較し、原因がdsh-mobileの同期ではなくDSHのワークスペース折り畳みとACPセッションのワークスペース未紐付けであることを特定。メンテナーが独立確認し、報告者としてクレジット
 - [TokenTracker #1307](https://github.com/xiufengsun/TokenTracker/pull/1307) — Limits画面にOpenKodoの5時間・7日・月次クレジット枠を追加。APIキー解決順・ドル建て表示・macOSアプリ表示まで対応（31ファイル、+1,444/−38）
 - [TokenTracker #1308](https://github.com/xiufengsun/TokenTracker/pull/1308) — Limits画面にCommand Codeの月次クレジット枠を追加（8ファイル、+231/−13）
 - [dsh-auto-continue #98](https://github.com/HsiangNianian/dsh-auto-continue/pull/98) — 自走ループがモデルの完了報告を無視して続く問題を修正（20ファイル、+468/−16）
