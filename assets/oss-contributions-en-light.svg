@@ -5,10 +5,10 @@
 <text x="44" y="73" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Lines added</text>
 <rect x="134.5" y="64" width="10" height="10" rx="2" fill="#cf222e"/>
 <text x="150.5" y="73" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#59636e">Lines deleted</text>
-<text x="852" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">Open for review 9</text>
-<text x="721.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">+3,432 / −138 lines</text>
-<text x="573" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">5 repos</text>
-<text x="508.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">Merged 6</text>
+<text x="852" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">Open for review 11</text>
+<text x="714" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">+3,432 / −138 lines</text>
+<text x="565.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">5 repos</text>
+<text x="501" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">Merged 6</text>
 <text x="28" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#59636e">Merged date / Repository</text>
 <text x="852" y="84" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#59636e">Added / Deleted</text>
 <rect x="238" y="112.5" width="496" height="13" rx="6.5" fill="#f6f8fa"/>

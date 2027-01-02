@@ -5,10 +5,10 @@
 <text x="44" y="73" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#9198a1">追加行</text>
 <rect x="98" y="64" width="10" height="10" rx="2" fill="#f85149"/>
 <text x="114" y="73" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#9198a1">削除行</text>
-<text x="852" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">レビュー待ち 9</text>
-<text x="748" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">+3,432 / −138 行</text>
-<text x="620" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">リポジトリ 5</text>
-<text x="528" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">マージ 6</text>
+<text x="852" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">レビュー待ち 11</text>
+<text x="740.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">+3,432 / −138 行</text>
+<text x="612.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">リポジトリ 5</text>
+<text x="520.5" y="52" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#9198a1">マージ 6</text>
 <text x="28" y="84" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1">マージ日 / リポジトリ</text>
 <text x="852" y="84" text-anchor="end" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" fill="#9198a1">追加 / 削除</text>
 <rect x="238" y="112.5" width="496" height="13" rx="6.5" fill="#161b22"/>
